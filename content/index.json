@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-11-30",
+      "theme": "cosmic_exploration",
+      "theme_name": "宇宙探索",
+      "title": "星际漫游：从仰望星空到触摸宇宙",
+      "summary": "当第一缕阳光穿过望远镜，谁正坐在驾驶舱里准备驶向未知的深空？",
+      "keywords": [
+        "太阳系",
+        "探测器",
+        "人造卫星",
+        "无线电波"
+      ],
+      "images": [
+        "2026-11-30_1_1_1173edbe.jpg"
+      ]
+    },
+    {
       "date": "2026-11-29",
       "theme": "life_science",
       "theme_name": "生命科学",
