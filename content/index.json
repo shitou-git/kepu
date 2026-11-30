@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-01",
+      "theme": "physics",
+      "theme_name": "科学小实验",
+      "title": "指尖魔法：家庭厨房里的科学小实验",
+      "summary": "把鸡蛋放进醋里，蛋壳竟然会慢慢变软，这究竟发生了什么？",
+      "keywords": [
+        "科学实验",
+        "醋蛋实验",
+        "酸碱中和",
+        "渗透作用"
+      ],
+      "images": [
+        "2026-12-01_1_1_5113e550.jpg"
+      ]
+    },
+    {
       "date": "2026-11-30",
       "theme": "cosmic_exploration",
       "theme_name": "宇宙探索",
