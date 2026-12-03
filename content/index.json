@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-03",
+      "theme": "cosmic_exploration",
+      "theme_name": "宇宙探索",
+      "title": "仰望星空：为什么人类要去遥远的深空",
+      "summary": "地球太挤了，我们决定去更远的地方找找答案。",
+      "keywords": [
+        "宇宙探索",
+        "太阳系",
+        "人造卫星",
+        "火星"
+      ],
+      "images": [
+        "2026-12-03_1_1_dc99f69e.jpg"
+      ]
+    },
+    {
       "date": "2026-12-02",
       "theme": "role_model",
       "theme_name": "榜样人物",
