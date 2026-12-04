@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-05",
+      "theme": "role_model",
+      "theme_name": "榜样人物",
+      "title": "星星科学家：照亮黑夜的榜样",
+      "summary": "当牛顿被苹果砸中，爱因斯坦掉进梦里，他们看到了什么？",
+      "keywords": [
+        "榜样人物",
+        "科学家故事",
+        "科学探索",
+        "坚持"
+      ],
+      "images": [
+        "2026-12-05_1_1_3258c515.jpg"
+      ]
+    },
+    {
       "date": "2026-12-03",
       "theme": "cosmic_exploration",
       "theme_name": "宇宙探索",
