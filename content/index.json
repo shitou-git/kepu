@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-06",
+      "theme": "life_science",
+      "theme_name": "生命科学",
+      "title": "身体里的微型工厂：谁在指挥你的每一次心跳？",
+      "summary": "",
+      "keywords": [
+        "细胞",
+        "DNA",
+        "血液循环",
+        "神经系统"
+      ],
+      "images": [
+        "2026-12-06_1_1_24795511.jpg"
+      ]
+    },
+    {
       "date": "2026-12-05",
       "theme": "role_model",
       "theme_name": "榜样人物",
