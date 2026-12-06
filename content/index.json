@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-07",
+      "theme": "cosmic_exploration",
+      "theme_name": "宇宙探索",
+      "title": "宇宙大冒险：我们如何看见星星？",
+      "summary": "夜幕降临，你抬头看月亮，它离地球有多远？",
+      "keywords": [
+        "太阳系",
+        "阿波罗计划",
+        "人造卫星",
+        "火星"
+      ],
+      "images": [
+        "2026-12-07_1_1_71a53ba7.jpg"
+      ]
+    },
+    {
       "date": "2026-12-06",
       "theme": "life_science",
       "theme_name": "生命科学",
