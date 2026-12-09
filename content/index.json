@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-10",
+      "theme": "cosmic_exploration",
+      "theme_name": "宇宙探索",
+      "title": "宇宙大冒险：从星空到深空的奇幻旅程",
+      "summary": "当第一缕星光穿透黑暗，我们如何跨越光年去触摸未知的边缘？",
+      "keywords": [
+        "天文",
+        "航天器",
+        "星际",
+        "黑洞"
+      ],
+      "images": [
+        "2026-12-10_1_1_9c4d99dd.jpg"
+      ]
+    },
+    {
       "date": "2026-12-09",
       "theme": "role_model",
       "theme_name": "榜样人物",
