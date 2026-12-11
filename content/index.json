@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-11",
+      "theme": "physics",
+      "theme_name": "科学小实验",
+      "title": "厨房里的魔法：揭秘食物变色的小秘密",
+      "summary": "切开柠檬瞬间变黑，这背后究竟隐藏着怎样的隐形反应？",
+      "keywords": [
+        "氧化反应",
+        "酸碱指示剂",
+        "细胞结构",
+        "家庭实验"
+      ],
+      "images": [
+        "2026-12-11_1_1_fc94f7d9.jpg"
+      ]
+    },
+    {
       "date": "2026-12-10",
       "theme": "cosmic_exploration",
       "theme_name": "宇宙探索",
