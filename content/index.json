@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "date": "2026-12-13",
+      "theme": "life_science",
+      "theme_name": "生命科学",
+      "title": "身体里的隐形工兵：DNA如何指挥你长大",
+      "summary": "切洋葱没哭？你的细胞正在悄悄复制蓝图，它们怎么避免出错？",
+      "keywords": [
+        "生命科学",
+        "DNA",
+        "细胞复制",
+        "遗传物质",
+        "身体成长"
+      ],
+      "images": [
+        "2026-12-13_1_1_22ba1dd9.jpg"
+      ]
+    },
+    {
       "date": "2026-12-12",
       "theme": "role_model",
       "theme_name": "榜样人物",
