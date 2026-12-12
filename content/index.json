@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "date": "2026-12-12",
+      "theme": "role_model",
+      "theme_name": "榜样人物",
+      "title": "改变世界的三个“怪人”：科学家的疯狂故事",
+      "summary": "谁把电送进了千家万户，又谁让病毒在显微镜下无处可逃？",
+      "keywords": [
+        "科学家",
+        "发明",
+        "微生物",
+        "DNA",
+        "探索"
+      ],
+      "images": [
+        "2026-12-12_1_1_8e26daa5.jpg"
+      ]
+    },
+    {
       "date": "2026-12-11",
       "theme": "physics",
       "theme_name": "科学小实验",
