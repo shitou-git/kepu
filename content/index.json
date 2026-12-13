@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "date": "2026-12-14",
+      "theme": "cosmic_exploration",
+      "theme_name": "宇宙探索",
+      "title": "太空迷航：我们的飞船真的回不了家吗？",
+      "summary": "猎户座飞船在深空迷路，面对黑暗宇宙，人类如何找到回家的路？",
+      "keywords": [
+        "宇宙探索",
+        "航天技术",
+        "猎户座飞船",
+        "导航系统",
+        "深空通信"
+      ],
+      "images": [
+        "2026-12-14_1_1_a38ab55e.jpg"
+      ]
+    },
+    {
       "date": "2026-12-13",
       "theme": "life_science",
       "theme_name": "生命科学",
