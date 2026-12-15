@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-15",
+      "theme": "physics",
+      "theme_name": "科学小实验",
+      "title": "厨房里的“隐形”变色魔术：酸碱大揭秘",
+      "summary": "滴一滴紫甘蓝汁，白醋和苏打水竟变成了“彩虹”，它们到底在变什么？",
+      "keywords": [
+        "科学小实验",
+        "酸碱指示剂",
+        "紫甘蓝",
+        "家庭实验"
+      ],
+      "images": [
+        "2026-12-15_1_1_dae6d4e9.jpg"
+      ]
+    },
+    {
       "date": "2026-12-14",
       "theme": "cosmic_exploration",
       "theme_name": "宇宙探索",
