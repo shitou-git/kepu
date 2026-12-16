@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-17",
+      "theme": "cosmic_exploration",
+      "theme_name": "宇宙探索",
+      "title": "星际快递员：我们的太空旅程",
+      "summary": "火箭冲出大气层时，你猜天上掉下的第一颗“石头”是什么？",
+      "keywords": [
+        "太空探索",
+        "人造卫星",
+        "系外行星",
+        "航天技术"
+      ],
+      "images": [
+        "2026-12-17_1_1_96ce464e.jpg"
+      ]
+    },
+    {
       "date": "2026-12-16",
       "theme": "role_model",
       "theme_name": "榜样人物",
