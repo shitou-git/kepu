@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "date": "2026-12-19",
+      "theme": "role_model",
+      "theme_name": "榜样人物",
+      "title": "星星点灯：两位科学家的夜航",
+      "summary": "深夜实验室亮起，谁在显微镜下看清了生命的密码？",
+      "keywords": [
+        "DNA",
+        "罗莎琳德·富兰克林",
+        "太空望远镜",
+        "宇宙观测",
+        "X射线照片"
+      ],
+      "images": [
+        "2026-12-19_1_1_af861fdf.jpg"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "theme": "physics",
       "theme_name": "科学小实验",

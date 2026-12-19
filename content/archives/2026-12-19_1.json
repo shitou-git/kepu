@@ -1,0 +1,36 @@
+{
+  "theme": "role_model",
+  "theme_name": "榜样人物",
+  "date": "2026-12-19",
+  "title": "星星点灯：两位科学家的夜航",
+  "summary": "深夜实验室亮起，谁在显微镜下看清了生命的密码？",
+  "keywords": [
+    "DNA",
+    "罗莎琳德·富兰克林",
+    "太空望远镜",
+    "宇宙观测",
+    "X射线照片"
+  ],
+  "content": "深夜实验室亮起，谁在显微镜下看清了生命的密码？\n\n### 看不见的手指\n\n1951年的伦敦，实验室里堆满了试管和烧杯，空气里飘着福尔马林的味道。Rosalind Franklin 站在暗室前，手里捏着一张黑白照片。这张照片叫“照片51号”，上面是X光穿过DNA纤维后留下的条纹。条纹在中间交叉，像一艘飞艇，又像一双张开的手指。没人一眼看出那是什么。\n\n她盯着那些线条，慢慢画出了分子骨架的轮廓。那些交叉说明DNA是螺旋结构。X光像一束看不见的手指，轻轻按在分子上，把它藏起来的形状逼了出来。这个原理叫X射线衍射：光穿过周期性排列的原子，会像水波穿过栅栏那样发生干涉，亮暗条纹的位置就藏着结构的秘密。\n\nFranklin 是英国人，她用这张照片为整个团队指了路。1953年，James Watson（美国人）和 Francis Crick（英国人）发表了双螺旋模型，把碱基配对和螺旋骨架说清楚了。Franklin 的衍射图是决定性的证据，没有它，模型就像没有地基的房子。她的故事提醒我们：科学常常是靠一张安静的图，把看不见的世界推到人眼前。\n\n生活里也有类似的时刻。你把手电筒照向百叶窗，墙上会出现一排排明暗条纹。光穿过缝隙时，就像DNA穿过X光，把自己的排列“印”出来。再想想你拍下的指纹：指纹本身没发光，可紫外灯一照，它的纹路就显形了。看不见的手势，也能留下看得见的痕迹。\n\n下次看到晶体、冰花，甚至雨后的油膜，试着问一句：那些亮纹在替谁说话？像Franklin一样，别急着跳过那张图，先蹲下来，看看线条交叉的地方藏了什么。\n\n[IMAGE_1]\n\n### 从实验室到银河\n\n实验室里的X光片只能记录分子留下的影子，那如果想直接看清亿万光年外的星星呢？人类发明了卫星，给地球装上了一双能伸向宇宙深处的眼睛。\n\n2009年，美国宇航局的“开普勒”太空望远镜升空。它不像我们小时候玩的望远镜那样对着地面看，而是悬在地球轨道上，整夜整夜地盯着同一片天空。它的工作方式有点像在漆黑的海滩上找萤火虫。\n\n普通地面望远镜有个大麻烦。地球表面有厚厚的空气层，就像一块不断晃动的玻璃。星光穿过空气时会被扰动，画面模糊不清，而且夜晚一过，就得等。卫星在大气层之外飞行，甩开了这块“晃动玻璃”。这里真空环境稳定，能进行长时间、不间断的观测。\n\n开普勒使用了一种叫“凌星法”的巧妙原理。当某颗遥远的恒星前方有行星经过时，那团小黑点会挡住一点点星光。恒星的光芒就会变得极其微弱。这种变化小得可怜，必须像开普勒这样灵敏的设备才能捕捉到。\n\n这就好比你在屋里开着一盏大灯。一只小飞蛾从灯前飞过，灯光几乎不会变暗。但如果灯远得像一个巨大的球，飞蛾飞过去时那瞬间的阴影，就需要非常精密的仪器才能察觉。开普勒就是靠捕捉这些微小的光影闪烁，找到了大量可能存在液态水、适合生命居住的行星。\n\n从实验室里那张记录DNA螺旋影子的X光片，到太空中记录恒星呼吸的探测器，科学家的思路一脉相承。都是利用光线作为信使，通过分析信使留下的痕迹，去还原看不见的世界。\n\n下次抬头看夜空时，试着找找最亮的那颗星。它在闪烁，不是因为它在眨眼，而是星光穿过地球大气层时，被不断流动的气流打乱了方向。如果卫星在头顶，它看到的星光就会稳得多。\n\n[IMAGE_2]",
+  "fact_card": [
+    "开普勒太空望远镜在寻找行星时，就像在漆黑的海滩上找萤火虫，它不直接看行星，而是看恒星被遮挡瞬间变暗的微小变化，从而发现那些可能存在液态水、适合生命居住的系外行星。",
+    "卫星能在太空中看清亿万光年外的星星，是因为它飞在地球大气层之外，甩开了像一块不断晃动的玻璃那样的干扰，在稳定的真空中能进行长时间、不间断的观测。"
+  ],
+  "thinking": [
+    "如果你用手电筒穿过不同疏密的百叶窗或栅栏，墙上的明暗条纹会有什么不同？试着改变缝隙的宽度和距离，观察光线是如何把“看不见的排列”变成看得见的图案的。",
+    "开普勒望远镜在黑暗的宇宙中捕捉恒星极其微弱的光变，这像极了你在屋里用大灯观察飞蛾飞过的瞬间阴影。你能利用家里的灯光和不同大小、不同飞行速度的小物体，设计一个实验来模拟这个过程吗？试着改变“飞蛾”的大小和飞行速度，看看你需要多灵敏的“眼睛”（比如手机的慢动作摄影或光传感器）才能捕捉到那一瞬间的亮度变化？"
+  ],
+  "image_prompts": [
+    "Watercolor hand-drawn illustration in Pixar animation style, bright colors, featuring a cartoon version of Rosalind Franklin standing in a 1951 London laboratory with test tubes and beakers, holding a black-and-white X-ray diffraction photo labeled \"Photo 51\" that shows crossing stripes resembling open fingers, surrounded by glowing light rays, no realistic human faces.",
+    "Watercolor hand-drawn illustration in Pixar animation style, bright colors, depicting a child using a flashlight to shine through window blinds, creating parallel light and shadow stripes on the wall, next to a glowing fingerprint under a UV light, with a small satellite and DNA spiral floating in the sky above, symbolic of light revealing hidden patterns, no realistic human faces."
+  ],
+  "section_count": 2,
+  "quality_issues": {
+    "banned_phrases": []
+  },
+  "file_id": "2026-12-19_1",
+  "images": [
+    "2026-12-19_1_1_af861fdf.jpg",
+    "2026-12-19_1_2_055b62e4.jpg"
+  ]
+}
