@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-20",
+      "theme": "life_science",
+      "theme_name": "生命科学",
+      "title": "身体里的隐形战士",
+      "summary": "你的细胞正在打仗，而DNA是它们神秘的作战地图。",
+      "keywords": [
+        "细胞",
+        "DNA",
+        "免疫",
+        "身体"
+      ],
+      "images": [
+        "2026-12-20_1_1_268a36d2.jpg"
+      ]
+    },
+    {
       "date": "2026-12-19",
       "theme": "role_model",
       "theme_name": "榜样人物",
