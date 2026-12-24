@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-24",
+      "theme": "cosmic_exploration",
+      "theme_name": "宇宙探索",
+      "title": "宇宙探索：从月球到火星的星际旅程",
+      "summary": "人类为何要离开地球，去那些冰冷的星空中寻找什么？",
+      "keywords": [
+        "火星",
+        "太空探索",
+        "国际空间站",
+        "旅行者号"
+      ],
+      "images": [
+        "2026-12-24_1_1_e257350a.jpg"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "theme": "role_model",
       "theme_name": "榜样人物",
