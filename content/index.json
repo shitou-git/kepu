@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "date": "2026-12-25",
+      "theme": "physics",
+      "theme_name": "科学小实验",
+      "title": "厨房里的科学大冒险：三个在家就能玩的小实验",
+      "summary": "盐会让冰融化吗？柠檬能发电吗？厨房就是最棒的实验室。",
+      "keywords": [
+        "家庭实验",
+        "物理现象",
+        "化学反应",
+        "科学探索"
+      ],
+      "images": [
+        "2026-12-25_1_1_15f4c815.jpg"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "theme": "cosmic_exploration",
       "theme_name": "宇宙探索",
