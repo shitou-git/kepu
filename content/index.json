@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "date": "2026-12-27",
+      "theme": "life_science",
+      "theme_name": "生命科学",
+      "title": "身体里的十万亿工人：揭秘生命的小工厂",
+      "summary": "你的细胞每时每刻都在打仗、吃饭、拆房子，猜猜它们谁最忙？",
+      "keywords": [
+        "细胞",
+        "DNA",
+        "免疫",
+        "昼夜节律",
+        "人体"
+      ],
+      "images": [
+        "2026-12-27_1_1_e55768e3.jpg"
+      ]
+    },
+    {
       "date": "2026-12-26",
       "theme": "role_model",
       "theme_name": "榜样人物",
