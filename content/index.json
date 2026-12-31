@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "date": "2026-12-31",
+      "theme": "cosmic_exploration",
+      "theme_name": "宇宙探索",
+      "title": "穿越星空的信件：人类如何触摸宇宙",
+      "summary": "如果今晚抬头看星星，你知道哪颗可能正发出求救信号吗？",
+      "keywords": [
+        "宇宙探索",
+        "星空",
+        "探测器",
+        "黑洞",
+        "火星"
+      ],
+      "images": [
+        "2026-12-31_1_1_eb46ac23.jpg"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "theme": "world_history",
       "theme_name": "世界历史",
